@@ -39,7 +39,7 @@ Simple-Python-Chatbot/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── .env                  # Local only, ignored by Git
+├── .env                  
 └── screenshots/
     └── output.png
 ```
@@ -215,6 +215,5 @@ The command should show the `.env` rule from `.gitignore`. Never commit or push 
 
 ## GitHub Repository
 
-GitHub repository: `https://github.com/YOUR_USERNAME/Simple-Python-Chatbot`
+GitHub repository: `https://github.com/ManojNandolakar/Simple-Python-Chatbot`
 
-Replace `YOUR_USERNAME` with your GitHub username after publishing the repository.
